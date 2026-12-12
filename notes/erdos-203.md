@@ -16,6 +16,10 @@ That timer covers the search and its coverage check. The exhaustive proof of opt
 
 Read the [finite proof](../evidence/203/README.md) for the multipliers, the symmetry argument and the extension. The [certificate checker](../evidence/203/check.py) counts actual divisors and bounds all remaining choices. A [second search](../evidence/203/optimal.py) independently maximizes coverage by pruning on the size of the remaining sets.
 
+## What if both signs must work?
+
+A related problem asks for both m·2ᵏ·3ˡ + 1 and m·2ᵏ·3ˡ − 1 to have a divisor among the same eight primes, using a single value of m. The two divisors may differ. The exact maximum falls to **3,730 pairs**. The [signed proof](../evidence/203/signed.md) gives two different maximizing choices and an [exhaustive check](../evidence/203/signed-check.py).
+
 ## Earlier work on common exponents
 
 The next construction uses a different, much larger progression. It asks for entire rows and columns of pairs.

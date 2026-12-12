@@ -20,10 +20,11 @@ Use Python 3.11 or later with assertions enabled. Both checkers use the standard
 ```sh
 python3 -IBS evidence/203/check.py
 python3 -IBS evidence/203/optimal.py
+python3 -IBS evidence/203/signed-check.py
 nice -n 19 python3 -IBS evidence/273/check.py
 ```
 
-The two 203 programs agree on 7,808 cells but can return different maximizing vectors. The 273 program should end with a positive margin of 204.966647 ppm rounded to six decimal places. One local run used about 31 seconds and 602 MB peak resident memory. Checking the arithmetic does not formalize the probability argument.
+The first two 203 programs agree on 7,808 cells but can return different maximizing vectors. The [signed variant](evidence/203/signed.md) covers at most 3,730 pairs simultaneously. The 273 program should end with a positive margin of 204.966647 ppm rounded to six decimal places. One local run used about 31 seconds and 602 MB peak resident memory. Checking the arithmetic does not formalize the probability argument.
 
 The Volas run on 203 used GPT-6.3 Astra High. Its verified candidate supplies the eight phases in [certificate.json](evidence/203/certificate.json). SHA-256 of the file is `b407443b5481c129f113b82d68b6fdd1cd03d35ee3dbfe61a9715642b69bda48`. Optimality and the ten-prime extension were checked separately. The six archive summaries document earlier work and incomplete checks. They do not include full historical computation logs.
 

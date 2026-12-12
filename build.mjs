@@ -65,13 +65,13 @@ function article(slug, category, md, file, illustration='') {
 for(const [slug,tag] of entries) {
   const file = 'notes/'+slug+'.md'
   let md = text(file)
-  if(slug==='erdos-203') md = md.replace('../evidence/203/README.md','/erdos-203/proof/')
+  if(slug==='erdos-203') md = md.replace('../evidence/203/README.md','/erdos-203/proof/').replace('../evidence/203/signed.md','/erdos-203/signed/')
   if(slug==='erdos-273') md = md.replace('../evidence/273/proof.md','/erdos-273/proof/')
   article(slug,tag,md,file,slug==='erdos-203'?grid:slug==='erdos-273'?toy:'')
 }
-for(const [id,file] of [[203,'README.md'],[273,'proof.md']]){
+for(const [id,file] of [[203,'README.md'],[203,'signed.md'],[273,'proof.md']]){
   const source = 'evidence/'+id+'/'+file
-  article('erdos-'+id+'/proof','Erdős #'+id,text(source)+'\n\n[Return to the research note](/erdos-'+id+'/)',source)
+  article('erdos-'+id+(file==='signed.md'?'/signed':'/proof'),'Erdős #'+id,text(source)+'\n\n[Return to the research note](/erdos-'+id+'/)',source)
 }
 page('404.html','Page not found','Page not found','<article><h1>Page not found</h1><a href="/#problems">Browse the research index →</a></article>')
 write('sitemap.xml','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+paths.map(p=>'<url><loc>'+origin+'/'+p+'</loc></url>').join('')+'</urlset>')
