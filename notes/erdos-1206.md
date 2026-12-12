@@ -1,10 +1,18 @@
 # How many cubes can have distinct pair sums?
 
-**Archive note · [Problem 1206](https://www.erdosproblems.com/1206)**
+**[Erdős problem 1206](https://www.erdosproblems.com/1206) · Bounds for sets of cubes**
 
 Call a set of positive roots A admissible if all sums x³ + y³ with x, y in A and x ≤ y are distinct. Can we keep at least cN roots from 1 through N for some fixed c > 0 and every sufficiently large N? Can one infinite admissible set have positive lower natural density?
 
-The archive constructs one infinite set with at least `X^(8/9−o(1))` roots through X for all sufficiently large X, using [estimates for counting solutions](https://matwbn.icm.edu.pl/ksiazki/aa/aa79/aa7913.pdf). Its packing arguments give upper bounds of 0.939264 for the limsup of the optimal finite fraction and 0.914056 for the upper logarithmic density of any infinite admissible set. The latter weights each root n ≤ X by 1/n and divides the total by log X before taking the limsup.
+Every infinite admissible set has **upper logarithmic density below 0.912234**. This density weights each root n ≤ X by 1/n and divides the total by log X before taking the limsup. The bound still allows a positive density.
+
+## What forces roots out?
+
+The identity 1³ + 12³ = 9³ + 10³ forces at least one of these four roots out. Multiplying all four by the same positive integer gives another obstruction. When obstructions overlap, a single missing root can account for several of them.
+
+We gave each root a budget equal to its reciprocal. Each collision used part of the budget of all four roots. Volas found a better order for processing 872 collisions, improving the earlier bound of 0.914056. The [proof and exact calculation](../evidence/1206/proof.md) explain how the finite list yields a bound for infinite sets.
+
+Even when we can choose a fresh set for each N, the limsup of the largest fraction we can keep is **below 0.939007**. A separate Volas search found 122 disjoint collisions, improving the earlier bound of 0.939264. In the other direction the archive constructs one infinite set with at least `X^(8/9−o(1))` roots through X for all sufficiently large X, using [estimates for counting solutions](https://matwbn.icm.edu.pl/ksiazki/aa/aa79/aa7913.pdf).
 
 ## Adding one smaller root costs at most a third
 

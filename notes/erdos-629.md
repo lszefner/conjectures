@@ -18,4 +18,10 @@ If two extras are red, every pair must contain blue to satisfy the right lists. 
 
 Complete all cross edges of a smallest bad example and minimize its palette. Any two colors must share a list, since otherwise merging them preserves list sizes and any coloring pulls back. Each color therefore occurs at least ⌈(q−1)/3⌉ times for q colors. At 35 vertices there are 140 slots, so q ≤ 20.
 
-A proposed exclusion of order 35 would raise the lower bound to 36. The standalone replay checked the construction above and all 17 splits for palettes of sizes 4 through 17. Sizes 18–20 remain unchecked in that replay. At order 36 a possible frequency pattern for a 15 + 21 split survived preliminary tests. No bad lists realizing it were established. The [general question](https://www.renyi.hu/~p_erdos/1980-07.pdf#page=4) and the exact value at four remain undecided here.
+A proposed exclusion of order 35 would raise the lower bound to 36. The standalone replay checked the construction above and all 17 splits for palettes of sizes 4 through 17. A later replay of the archived program excluded all 17 splits at sizes 18, 19 and 20 as well. A separate review of the inherited counting bounds and certificate logic is still needed before raising the lower bound here. At order 36 a possible frequency pattern for a 15 + 21 split survived preliminary tests. No bad lists realizing it were established.
+
+## A near miss at 39 vertices
+
+In a separate search on 39 vertices and 12 colors, the [best Volas candidate](../evidence/629/lists.json) blocked 4,077 of the 4,096 red subsets. An [exhaustive check](../evidence/629/check.py) confirms that the 19 remaining subsets give valid colorings, so it provides no counterexample.
+
+The [general question](https://www.renyi.hu/~p_erdos/1980-07.pdf#page=4) and the exact value at four remain undecided here.
