@@ -14,6 +14,7 @@ const entries = [
   ['erdos-1206','Erdős #1206','Distinct pair sums of cubes','Logarithmic density below 0.912234'],
   ['integer-rays','Quantum physics','Contextuality after removing a direction','Exact threshold at height four'],
   ['spectral-graphs','Graph theory','One graph bound, many inequalities','248 checks and 799 follow-up deductions'],
+  ['triple-coverage','Combinatorics','How many triples can 80 tests cover?','Maximum between 5,520 and 6,434'],
   ['lehmer-totient','Lehmer','Totients of composite numbers','Restrictions for 37-smooth totients'],
   ['matrix-lifting','Algebra','Lifting commuting binary matrices','A criterion modulo four']
 ]
@@ -42,12 +43,12 @@ const grid = '<figure id="grid"><canvas width="120" height="120" aria-label="Eac
 const toy = '<figure id="toy"><h3>Try three shifted primes</h3><p>Choose one remainder per modulus. Blue numbers are covered. The white numbers escape. This example repeats every 12 integers.</p>'+
   [4,6,12].map((n,i)=>'<label>mod '+n+'<select>'+Array.from({length:n},(_,j)=>'<option'+(j===i?' selected':'')+'>'+j+'</option>').join('')+'</select></label>').join('')+
   '<div class="cells" aria-hidden="true"></div><output aria-live="polite"></output><figcaption>This small example illustrates the question alone.</figcaption></figure>'
-page('','Mathematical research notes','Explore six Erdős problems, quantum contextuality, spectral graph theory, Lehmer’s question and commuting matrices.',
+page('','Mathematical research notes','Explore six Erdős problems, quantum contextuality, spectral graph theory, triple coverage, Lehmer’s question and commuting matrices.',
   '<section class="hero"><div><a class="label" href="/erdos-203/">Erdős #203 &nbsp; / &nbsp; Number theory</a>'+
   '<h1>How much can<br> eight primes cover?</h1>'+
   '<p>Each blue square is a pair of exponents for which we can prove that 1 + m·2ᵏ·3ˡ is composite. With these eight primes, exactly <strong>7,808</strong> of the 14,400 pairs can be covered at once.</p>'+
   '<a class="cta" href="/erdos-203/">Explore the proof '+arrow+'</a></div>'+grid+'</section>'+
-  '<section id="problems"><h2>Research index</h2><p>Ten research notes. Each separates what was proved from what remains open.</p>'+
+  '<section id="problems"><h2>Research index</h2><p>Eleven research notes. Each separates what was proved from what remains open.</p>'+
   entries.map(([slug,tag,name,result])=>'<a class="row" href="/'+slug+'/"><span>'+tag+'</span><strong>'+name+'</strong><span>'+result+'</span>'+arrow+'</a>').join('')+'</section>')
 function article(slug, category, md, file, illustration='') {
   const title = md.split('\n')[0].slice(2)

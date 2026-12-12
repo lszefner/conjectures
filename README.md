@@ -12,6 +12,7 @@
 | [Erdős 1206](notes/erdos-1206.md) | Upper logarithmic density below 0.912234 and finite limsup below 0.939007 | [Proof, order and integer replay](evidence/1206/) |
 | [Integer rays](notes/integer-rays.md) | Height four is the first integer pool to survive every one-ray deletion | [Witness and exact coloring checks](evidence/ks/) |
 | [Spectral graphs](notes/spectral-graphs.md) | 248 Randić comparisons and 799 separate deductions from published bounds | [IDs and exact polynomial checker](evidence/spectral/) |
+| [Triple coverage](notes/triple-coverage.md) | Between 5,520 and 6,434 triples with 80 tests of size nine on 36 features | [Two constructions and a counting check](evidence/coverage/) |
 | [Lehmer](notes/lehmer-totient.md) | Restrictions when the totient is 37-smooth | Archive summary and exponent count |
 | [Matrix lifting](notes/matrix-lifting.md) | Lifting a commuting triple from modulo two to modulo four | Archive summary and linear test |
 
@@ -27,6 +28,7 @@ python3 -IBS evidence/629/check.py
 python3 -IBS evidence/1206/check.py
 python3 -IBS evidence/ks/check.py
 python3 -IBS evidence/spectral/check.py preuves_spectrales.zip
+python3 -IBS evidence/coverage/check.py
 nice -n 19 python3 -IBS evidence/273/check.py
 ```
 
